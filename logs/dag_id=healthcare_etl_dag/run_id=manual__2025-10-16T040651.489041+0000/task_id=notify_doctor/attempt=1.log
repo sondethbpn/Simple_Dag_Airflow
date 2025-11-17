@@ -1,0 +1,11 @@
+{"timestamp":"2025-10-16T04:10:47.650009","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-10-16T04:10:47.651466","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_etl_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:10:50.006937Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:50.010766Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:50.013245Z","level":"info","event":"Current task name:notify_doctor","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:50.015066Z","level":"info","event":"Dag name:healthcare_etl_dag","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:50.017170Z","level":"info","event":"📧 Notifying doctor: sending completion email...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:50.017883Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:50.018366Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:50.018918Z","level":"info","event":"Task operator:<Task(PythonOperator): notify_doctor>","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:10:47.709375","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}

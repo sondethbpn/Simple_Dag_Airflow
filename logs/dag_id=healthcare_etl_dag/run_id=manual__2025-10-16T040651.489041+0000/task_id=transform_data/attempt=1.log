@@ -1,0 +1,11 @@
+{"timestamp":"2025-10-16T04:07:28.698647","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-10-16T04:07:28.713403","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_etl_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:07:28.812936","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-10-16T04:07:31.104579Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:07:31.106136Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:07:31.107030Z","level":"info","event":"Current task name:transform_data","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:07:31.108045Z","level":"info","event":"Dag name:healthcare_etl_dag","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:07:31.109352Z","level":"info","event":"🧹 Transforming data: filling missing values, cleaning errors...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:07:31.111500Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:07:31.112283Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-16T04:07:31.113005Z","level":"info","event":"Task operator:<Task(PythonOperator): transform_data>","chan":"stdout","logger":"task"}

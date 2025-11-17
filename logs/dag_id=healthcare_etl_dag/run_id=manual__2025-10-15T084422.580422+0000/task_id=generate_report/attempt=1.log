@@ -1,0 +1,11 @@
+{"timestamp":"2025-10-15T08:45:41.284219","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-10-15T08:45:41.286103","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_etl_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-15T08:45:41.358684","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-10-15T08:45:41.581091Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T08:45:41.581906Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T08:45:41.587343Z","level":"info","event":"Current task name:generate_report","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T08:45:41.588286Z","level":"info","event":"Dag name:healthcare_etl_dag","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T08:45:41.588999Z","level":"info","event":"📊 Generating final diagnosis report...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T08:45:41.589793Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T08:45:41.590707Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T08:45:41.591507Z","level":"info","event":"Task operator:<Task(PythonOperator): generate_report>","chan":"stdout","logger":"task"}

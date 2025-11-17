@@ -1,0 +1,14 @@
+{"timestamp":"2025-10-16T04:43:12.167109","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:43:50.812712","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:44:21.546622","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:45:05.719027","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:45:37.121400","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:46:07.925177","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:51:14.487166","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:51:47.358204","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:52:18.372666","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:53:13.062437","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T04:54:27.384742","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T05:00:24.948537","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T05:04:10.806968","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-16T05:04:41.304824","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_env_etl.py","logger":"airflow.models.dagbag.DagBag"}

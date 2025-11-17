@@ -1,0 +1,11 @@
+{"timestamp":"2025-10-15T09:09:38.348283","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-10-15T09:09:38.375815","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/healthcare_etl_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-10-15T09:09:38.869004","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-10-15T09:09:41.522851Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T09:09:41.525992Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T09:09:41.526627Z","level":"info","event":"Current task name:extract_csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T09:09:41.527228Z","level":"info","event":"Dag name:healthcare_etl_dag","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T09:09:41.527686Z","level":"info","event":"🔹 Extracting patient data from patient_data.csv...","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T09:09:41.528152Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T09:09:41.528570Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-10-15T09:09:41.529138Z","level":"info","event":"Task operator:<Task(PythonOperator): extract_csv>","chan":"stdout","logger":"task"}
